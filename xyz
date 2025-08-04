@@ -1,0 +1,15 @@
+
+        feel-temp =response.temprature_feels_like
+        min-temp = response.temprature_min
+        max-temp = response.temprature_max
+        pressure = response.pressure
+        humidity = response.humidity
+
+
+const api_key = "982407b94a04949a6d1aa2c44e02ba5d";
+const url = `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${API_key}`
+
+
+const max_temp = document.querySelector(".max-temp");
+const pressure = document.querySelector(".pressure");
+const humidity = document.querySelector(".humididty");
